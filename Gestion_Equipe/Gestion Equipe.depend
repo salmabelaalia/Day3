@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1757544221 source:c:\users\pc\desktop\gestion equipe\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+
